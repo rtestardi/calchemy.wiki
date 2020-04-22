@@ -17,4 +17,4 @@ Storage Examples:
 
 Link examples:
 
-> https://rtestardi.github.io/calchemy/calchemy.html?dog%3D25&cat%3D32&dog*cat
+> https://rtestardi.github.io/calchemy/calchemy.html?speed%3D60mph&force%3D100%20lbf&speed*force%3Fhp
