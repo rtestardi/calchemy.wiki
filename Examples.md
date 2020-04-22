@@ -11,3 +11,7 @@ Storage Examples:
 > 
 > 60 PiB/month ? Gbps
 > <br>= 205.644 Gbps
+
+Link examples:
+
+> https://rtestardi.github.io/calchemy/calchemy.html?dog%3D25&cat%3D32&dog*cat
