@@ -1,3 +1,3 @@
 Welcome to the Calchemy wiki!
 
-[[Examples]]
+[[Rich's Examples]]
