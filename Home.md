@@ -1,1 +1,3 @@
-Welcome to the calchemy wiki!
+Welcome to the Calchemy wiki!
+
+[[Examples]]
