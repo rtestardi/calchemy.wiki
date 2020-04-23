@@ -17,7 +17,7 @@ Storage Examples:
 
 Motorcycle gearing:
 
-> https://rtestardi.github.io/calchemy/calchemy_dev.html?primary%3D2.219&final%3D2.929&gear6%3D1.037&radius%3D17inch/2+150mm*60%25&12000rpm/primary/gear6/final*radius%3Fmph
+> https://rtestardi.github.io/calchemy/calchemy.html?primary%3D2.219&final%3D2.929&gear6%3D1.037&radius%3D17inch/2+150mm*60%25&12000rpm/primary/gear6/final*radius%3Fmph
 
 Ambiguous examples:
 
