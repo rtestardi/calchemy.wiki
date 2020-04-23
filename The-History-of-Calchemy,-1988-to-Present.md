@@ -1,5 +1,5 @@
 * 1988: Ken and Rich meet at HP; Ken shares his idea and Rich shares his prototype!
-* 1993: Unicalc is released to the world as a 16-bit Windows application, on 5.25" and 3.5" floppies for 9.95!
+* 1993: Unicalc is released to the world as a 16-bit Windows application, on 5.25" and 3.5" floppies for 79.95!
 * 2001: Unicalc is released for PalmOS.
 * 2002: Unicalc changes name to Calchemy.
 * 2009: Calchemy is released for iOS, on iPhone.
