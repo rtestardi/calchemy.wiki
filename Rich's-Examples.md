@@ -15,6 +15,10 @@ Storage Examples:
 > 60 PiB/month ? Gbps
 > <br>= 205.644 Gbps
 
+Ambiguous examples:
+
+> *a=1A&*n=1N&*j=1J&*w=1W&*pa=1Pa&*v=1V&*f=1F&*h=1H&*wb=1Wb&*t=1T&*hz=1Hz&*va=1VA&*ev=1eV&ft&pa&ha&ct
+
 Link examples:
 
 > https://rtestardi.github.io/calchemy/calchemy.html?speed%3D60mph&force%3D100%20lbf&speed*force%3Fhp
