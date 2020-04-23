@@ -1,4 +1,4 @@
-* 1988: Ken and Rich meet at HP; Ken shares his idea and Rich shares his prototype!
+* 1988: Ken and Rich meet at HP; Ken shares his idea and Rich shares his prototype code!
 * 1993: Unicalc is released to the world as a 16-bit Windows application, on 5.25" and 3.5" floppies, for $79.95, including support for:
   * Solve By Dimensional Analysis,
   * Overloaded Units,
