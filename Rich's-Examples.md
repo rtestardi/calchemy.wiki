@@ -17,12 +17,8 @@ Storage Examples:
 
 Motorcycle gearing:
 
-> https://rtestardi.github.io/calchemy/calchemy.html?primary%3D2.219&final%3D2.929&gear6%3D1.037&radius%3D17inch/2+150mm*60%25&12000rpm/primary/gear6/final*radius%3Fmph
+> https://rtestardi.github.io/calchemy/calchemy_dev.html?primary%3D2.219%20&%20gear6%3D1.037%20&%20final%3D2.929%20&%20radius%3D17inch/2+150mm*60%25%20&%2012000rpm/primary/gear6/final*radius%20%3F%20mph
 
-Ambiguous examples:
+Ambiguous case examples:
 
-> *a=1A&*n=1N&*j=1J&*w=1W&*pa=1Pa&*v=1V&*f=1F&*h=1H&*wb=1Wb&*t=1T&*hz=1Hz&*va=1VA&*ev=1eV&ft&pa&ha&ct
-
-Link examples:
-
-> https://rtestardi.github.io/calchemy/calchemy.html?speed%3D60mph&force%3D100%20lbf&speed*force%3Fhp
+> *a=1A & *n=1N & *j=1J & *w=1W & *pa=1Pa & *v=1V & *f=1F & *h=1H & *wb=1Wb & *t=1T & *hz=1Hz & *va=1VA & *ev=1eV & ft & pa & ha & ct
