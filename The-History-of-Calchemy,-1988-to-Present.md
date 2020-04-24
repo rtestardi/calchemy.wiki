@@ -1,5 +1,5 @@
 * 1988: Ken and Rich meet at HP; Ken shares his brilliant idea and Rich shares his prototype code!
-* 1993: Ken incorporates Calchemy Software, Inc., and Unicalc is released to the world as a 16-bit Windows application, on 5.25" and 3.5" floppies, for $79.00, including support in 1993 for all of the major features found in the new-but-not-so-new javascript Calchemy of 2020:
+* 1993: Ken incorporates Calchemy Software, Inc., and Unicalc is released to the world as a 16-bit Windows application, on 5.25" and 3.5" floppies, for $79.00, including in 1993 all of the major features found in the new-but-not-so-new javascript Calchemy of 2020:
   * Solve By Dimensional Analysis,
   * Overloaded Units,
   * Free Units,
