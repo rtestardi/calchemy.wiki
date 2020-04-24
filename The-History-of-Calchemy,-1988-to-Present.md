@@ -11,12 +11,17 @@
 * 2009: Calchemy is released for iOS, on iPhone and iPod Touch.
 * 2020: Calchemy is released for web browsers, in javascript!
 
+***
+
 Then:
 
 ![then](https://github.com/rtestardi/resources/blob/master/calchemy_then.jpg)
 ![then2](https://github.com/rtestardi/resources/blob/master/calchemy_then2.jpg)
 ![then3](https://github.com/rtestardi/resources/blob/master/calchemy_then3.jpg)
 
+***
+
 And now:
 
 ![now](https://github.com/rtestardi/resources/blob/master/calchemy_now.jpg)
+![now2](https://github.com/rtestardi/resources/blob/master/calchemy_now2.jpg)
