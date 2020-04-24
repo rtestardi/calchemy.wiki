@@ -1,9 +1,12 @@
 * 1988: Ken and Rich meet at HP; Ken shares his idea and Rich shares his prototype code!
-* 1993: Unicalc is released to the world as a 16-bit Windows application, on 5.25" and 3.5" floppies, for $79.95, including support for all of Calchemy's current major features:
+* 1993: Unicalc is released to the world as a 16-bit Windows application, on 5.25" and 3.5" floppies, for $79.95, including support for all of the new javascript Calchemy's current major features:
   * Solve By Dimensional Analysis,
   * Overloaded Units,
   * Free Units,
-  * Pluralized Units, and
+  * Pluralized Units,
+  * Unit Select,
+  * Unit Search,
+  * Unit Details, and
   * A Large Units and Physical Properties Database!
 * 2001: Unicalc is released for PalmOS, on Palm PDAs.
 * 2002: Unicalc changes name to Calchemy.
