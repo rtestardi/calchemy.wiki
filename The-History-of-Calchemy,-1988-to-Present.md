@@ -4,9 +4,7 @@
   * Overloaded Units,
   * Free Units,
   * Pluralized Units,
-  * Unit Select,
-  * Unit Search,
-  * Unit Details, and
+  * Unit Select, Search, and Details, and
   * A Large Units and Physical Properties Database!
 * 2001: Unicalc is released for PalmOS, on Palm PDAs.
 * 2002: Unicalc changes name to Calchemy.
