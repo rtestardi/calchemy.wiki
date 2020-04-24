@@ -10,3 +10,11 @@
 * 2002: Unicalc changes name to Calchemy.
 * 2009: Calchemy is released for iOS, on iPhone and iPod Touch.
 * 2020: Calchemy is released for web browsers, in javascript!
+
+Then:
+
+![then](https://github.com/rtestardi/resources/blob/master/calchemy_then.jpg)
+
+Now:
+
+![now](https://github.com/rtestardi/resources/blob/master/calchemy_now.jpg)
