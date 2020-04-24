@@ -5,7 +5,7 @@
   * Free Units,
   * Pluralized Units,
   * Unit Select, Search, and Details, and
-  * A Large Units and Physical Properties Database!
+  * A Comprehensive Units and Physical Properties Database!
 * 2001: Unicalc is released for PalmOS, on Palm PDAs.
 * 2002: Unicalc changes name to Calchemy.
 * 2009: Calchemy is released for iOS, on iPhone and iPod Touch.
