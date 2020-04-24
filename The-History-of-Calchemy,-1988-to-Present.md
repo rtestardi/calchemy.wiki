@@ -17,6 +17,6 @@ Then:
 ![then2](https://github.com/rtestardi/resources/blob/master/calchemy_then2.jpg)
 ![then3](https://github.com/rtestardi/resources/blob/master/calchemy_then3.jpg)
 
-Now:
+And now:
 
 ![now](https://github.com/rtestardi/resources/blob/master/calchemy_now.jpg)
