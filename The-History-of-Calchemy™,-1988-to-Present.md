@@ -16,6 +16,7 @@
 Then:
 
 ![then](https://github.com/rtestardi/resources/blob/master/calchemy_then.jpg)
+![then1](https://github.com/rtestardi/resources/blob/master/calchemy_then1.jpg)
 ![then2](https://github.com/rtestardi/resources/blob/master/calchemy_then2.jpg)
 ![then3](https://github.com/rtestardi/resources/blob/master/calchemy_then3.jpg)
 
