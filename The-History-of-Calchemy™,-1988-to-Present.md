@@ -8,7 +8,7 @@
   * A Large Units and Physical Constants and Properties Database!
 * 1993: Calchemy Software, Inc., wins designfax Five-Star Product Of The Month award for Unicalc.
 * 2001: Unicalc is released for PalmOS, on PDAs.
-* 2002: Unicalc name is changed to Calchemy™.
+* 2002: Unicalc name is changed to Calchemy&trade;.
 * 2009: Calchemy is released for iOS, on iPhone and iPod Touch.
 * 2020: Calchemy is released for web browsers, in javascript!
 
