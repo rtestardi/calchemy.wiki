@@ -82,7 +82,7 @@ When the user evaluates "expression ? unit", Calchemy simply treats the "?" as a
 
 That's about all there is to it!
 
-# Solve by Dimensional Analysis
+# Solve By Dimensional Analysis
 
 The tricky part comes when the user uses a ";" in an equation instead of a "*" or "/"!  What Calchemy does in response is evaluate the left- and right-hand-sides 4 different ways:
 
