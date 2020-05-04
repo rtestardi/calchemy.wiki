@@ -36,7 +36,7 @@ Then, we define our base units with coefficients of 1.0 and a single (different)
     deltaK = (1.0) [0, 0, 0, 1, 0, 0, 0, 0]
     etc.
 
-Scalar numbers are represented by all exponents 0, like pi:
+Scalar numbers are represented by all exponents being 0, like pi:
 
     pi = (3.14159) [0, 0, 0, 0, 0, 0, 0, 0]
 
