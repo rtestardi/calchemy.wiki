@@ -66,7 +66,7 @@ Ultimately, when we run thru a few more derived units, we come up with a term fo
 
 2 horsepower would of course be:
 
-    2 horsepower = (745.699*2) [1, 2, -3, 0, 0, 0, 0, 0]
+    2 horsepower = (2*745.699) [1, 2, -3, 0, 0, 0, 0, 0]
 
 Coincidentally, a watt is:
 
