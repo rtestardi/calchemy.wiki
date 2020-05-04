@@ -1,5 +1,7 @@
 Welcome to the Calchemy wiki!
 
+[[How does Calchemy work?]]
+
 [[Ken's Examples]]
 
 [[Rich's Examples]]
