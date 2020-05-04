@@ -7,7 +7,7 @@ Every "number" in Calchemy is represented as a structure containing a coefficien
 
 The exponents represent the power of each of the various "base dimensions" understood by Calchemy:
 
-    exponents[0] = power of MASS
+    exponents[0] = power of MASS  (represented as kilogram on the outside and gram on the inside)
     exponents[1] = power of LENGTH
     exponents[2] = power of TIME
     exponents[3] = power of TEMP
