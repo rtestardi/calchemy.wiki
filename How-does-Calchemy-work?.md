@@ -7,14 +7,14 @@ Every "number" in Calchemy is represented as a structure containing a coefficien
 
 The exponents represent the power of each of the various "base dimensions" understood by Calchemy:
 
-    exponents[0] = power of MASS  (represented as kilogram on the outside and gram on the inside)
-    exponents[1] = power of LENGTH  (meter)
-    exponents[2] = power of TIME  (second)
-    exponents[3] = power of TEMP  (deltaK)
-    exponents[4] = power of STORAGE  (bit)
+    exponents[0] = power of MASS  (represented as kilograms externally and grams internally)
+    exponents[1] = power of LENGTH  (meters)
+    exponents[2] = power of TIME  (seconds)
+    exponents[3] = power of TEMP  (degrees K)
+    exponents[4] = power of STORAGE  (bits)
     exponents[5] = power of MONEY  (dollar)
-    exponents[6] = power of CURRENT  (ampere)
-    exponents[7] = power of SUBSTANCE  (mole)
+    exponents[6] = power of CURRENT  (amperes)
+    exponents[7] = power of SUBSTANCE  (moles)
 
 The various math operations are applied to both the coefficient and the exponents of each "number", as follows:
 
