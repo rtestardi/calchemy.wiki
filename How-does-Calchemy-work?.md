@@ -44,7 +44,7 @@ Numerator terms are represented by positive exponents and denominator terms are 
 
 Then we define derived units in terms of the base dimensions.
 
-For example, since a liter is a cubic decimeter (and a decimeter is 0.1 meter), a liter is represented as:
+For example, since a liter is a cubic decimeter (and a decimeter is 0.1 meter), a liter is defined as:
 
     liter = (0.1 meter)^3
 
