@@ -97,8 +97,8 @@ If any of these result in a final dimensionless result, that result is printed, 
 
 Units like "lb" may be defined multiple ways (like, as lbf and lbm):
 
-    lb,lbf = (4.44822) [1, 1, -2, 0, 0, 0, 0, 0]
-    lb,lbm = (453.592) [1, 0, 0, 0, 0, 0, 0, 0]
+    lbf,lb = (4.44822) [1, 1, -2, 0, 0, 0, 0, 0]
+    lbm,lb = (453.592) [1, 0, 0, 0, 0, 0, 0, 0]
 
 Just like with solve by dimensional analysis, when the user uses an overloaded unit like this in an equation, Calchemy evaluates all possible interpretations of the unit!
 
