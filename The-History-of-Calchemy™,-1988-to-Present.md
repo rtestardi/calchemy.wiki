@@ -4,6 +4,7 @@
   * Overloaded Units,
   * Free Units,
   * Pluralized Units,
+  * Show Interpretations,
   * Unit Select, Search, and Details, and
   * A Large Units and Physical Constants and Properties Database!
 * 1993: Calchemy Software, Inc., Unicalc wins designfax Five-Star Product Of The Month award!
