@@ -16,7 +16,7 @@ Storage Examples:
 > <br>= 205.644 Gbps
 > 
 > 64kB * 20; 250ms ? MB/s
-> = 5.12 MB/s
+> <br> = 5.12 MB/s
 
 
 Motorcycle gearing:
