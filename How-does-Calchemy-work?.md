@@ -1,4 +1,4 @@
-_"A number is meaningless without units!"_ -- some mechanical engineering professor at University of Virginia
+_"A number is meaningless without units!"_ -- a mechanical engineering professor at University of Virginia
 
 Every "number" in Calchemy is represented as a structure containing a coefficient and an array of dimensional exponents:
 
