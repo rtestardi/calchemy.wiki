@@ -90,7 +90,7 @@ The tricky part comes when the user uses a ";" in an equation instead of a "*" o
 
 1.	left * right
 2.	left / right
-3.	right / left
+3.	(1/left) * right
 4.	1/(left * right)
 
 If any of these result in a final dimensionless result, that result is printed, along with the interpretation that worked!
