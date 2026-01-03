@@ -11,7 +11,7 @@
 * 2001: Unicalc is released for PalmOS, on PDAs.
 * 2002: Unicalc name is changed to Calchemy&trade;.
 * 2009: Calchemy is released for iOS, on iPhone and iPod Touch.
-* 2020: Calchemy is released for web browsers, in [javascript](https://rtestardi.github.io/calchemy/calchemy.html)!
+* 2020: Calchemy is released free for web browsers, in [javascript](https://rtestardi.github.io/calchemy/calchemy.html)!
 
 ***
 
